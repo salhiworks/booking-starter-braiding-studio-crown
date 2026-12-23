@@ -1,0 +1,20 @@
+{
+  "photos": [
+    {"name": "wall-cornrows", "master": "wall-cornrows", "ratio": "9:16", "width": 1280, "widths": [420, 640, 860, 1280], "quality": 46},
+    {"name": "wall-knotless", "master": "wall-knotless", "ratio": "9:16", "width": 1280, "widths": [420, 640, 860, 1280], "quality": 46},
+    {"name": "wall-crown", "master": "wall-crown", "ratio": "9:16", "width": 1280, "widths": [420, 640, 860, 1280], "quality": 46},
+    {"name": "small-knotless", "master": "small-knotless", "ratio": "3:4", "width": 1500, "widths": [560, 900, 1500], "quality": 46},
+    {"name": "half-up", "master": "half-up", "ratio": "4:5", "width": 1500, "widths": [560, 900, 1500], "quality": 46},
+    {"name": "twists", "master": "twists", "ratio": "4:5", "width": 1400, "widths": [560, 900, 1400], "quality": 44},
+    {"name": "beads", "master": "beads", "ratio": "16:9", "width": 1600, "widths": [640, 1000, 1600], "quality": 46},
+    {"name": "parting", "master": "parting", "ratio": "21:9", "width": 1800, "widths": [700, 1200, 1800], "quality": 46},
+    {"name": "locs", "master": "locs", "ratio": "21:9", "width": 1800, "widths": [700, 1200, 1800], "quality": 46},
+    {"name": "length-hip", "master": "length-hip", "ratio": "2688:1520", "width": 2200, "widths": [900, 1500, 2200], "quality": 46},
+    {"name": "length-waist", "master": "length-waist", "ratio": "1088:1520", "width": 890, "widths": [364, 607, 890], "position": "right", "quality": 46},
+    {"name": "length-back", "master": "length-back", "ratio": "1088:1520", "width": 890, "widths": [364, 607, 890], "position": "right", "quality": 46},
+    {"name": "length-shoulder", "master": "length-shoulder", "ratio": "1088:1520", "width": 890, "widths": [364, 607, 890], "position": "right", "quality": 46},
+    {"name": "chair", "master": "chair", "ratio": "16:9", "width": 1800, "widths": [700, 1200, 1800], "quality": 48},
+    {"name": "scarf", "master": "scarf", "ratio": "4:5", "width": 1300, "widths": [560, 900, 1300], "quality": 46},
+    {"name": "door", "master": "door", "ratio": "4:5", "width": 1500, "widths": [560, 900, 1500], "quality": 46}
+  ]
+}

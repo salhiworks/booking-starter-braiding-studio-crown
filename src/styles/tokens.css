@@ -1,0 +1,76 @@
+/* Every value this design uses. The page's own CSS (site.css) and the booking sheet (booking.css) read them;
+   --accent and its three derived tones are set at run time from the owner's colour (src/lib/accent.ts). */
+:root {
+  /* The four walls */
+  --ochre: #e8a317;
+  --espresso: #23130b;
+  --cream: #fff6e3;
+  --brick: var(--accent);
+
+  /* Page */
+  --paper: var(--cream);
+  --raised: #fffbf2;
+  --ink: var(--espresso);
+  --soft: #4a3225; /* reading text on cream */
+  --muted: #765846; /* small text on cream: 5.9:1 */
+  --line: #dfcfb0;
+  --dark: var(--espresso);
+  --on-dark: var(--cream);
+  --on-dark-muted: #cdb89d;
+  --danger: #9c1c1c;
+
+  --accent: #b23a1e;
+  --on-accent: #fff6e3;
+  --accent-ink: #b23a1e;
+  --accent-light: #f0906f;
+
+  /* Type */
+  --font-display: 'Rozha One', 'Bodoni 72', Didot, Georgia, serif;
+  --font-text: 'Outfit Variable', 'Avenir Next', system-ui, sans-serif;
+  --font-label: var(--font-text);
+
+  /* Shape and rhythm */
+  --radius: 0px;
+  --radius-lg: 0px;
+  --gutter: clamp(1.25rem, 3.4vw, 3.5rem);
+  --rail: clamp(3.25rem, 6.4vw, 6rem); /* the braid that runs down the hours */
+  --ease: cubic-bezier(0.22, 0.8, 0.24, 1);
+  --screen: 100svh;
+
+  /* The booking sheet (booking.css reads only these) */
+  --bk-bg: var(--cream);
+  --bk-ink: var(--espresso);
+  --bk-soft: var(--soft);
+  --bk-muted: var(--muted);
+  --bk-line: #d9c6a3;
+  --bk-line-strong: #8d6d55; /* borders of inputs: 3:1 or more on --bk-field */
+  --bk-field: var(--raised);
+  --bk-wash: color-mix(in srgb, var(--ochre) 26%, transparent);
+  --bk-accent: var(--accent);
+  --bk-on-accent: var(--on-accent);
+  --bk-accent-ink: var(--accent-ink);
+  --bk-danger: var(--danger);
+  --bk-head-bg: var(--espresso);
+  --bk-head-ink: var(--cream);
+  --bk-head-line: var(--espresso);
+  --bk-summary-bg: var(--ochre);
+  --bk-summary-ink: var(--espresso);
+  --bk-summary-muted: #4b2d0c;
+  --bk-summary-line: rgb(35 19 11 / 0.28);
+  --bk-veil: rgb(35 19 11 / 0.66);
+  --bk-radius: 0px;
+  --bk-radius-lg: 0px;
+  --bk-day-radius: 0px;
+  --bk-title-font: var(--font-display);
+  --bk-title-weight: 400;
+  --bk-title-tracking: -0.01em;
+  --bk-title-case: none;
+  --bk-label-font: var(--font-label);
+  --bk-label-weight: 500;
+  --bk-label-size: 0.8125rem;
+  --bk-label-case: none;
+  --bk-label-tracking: 0;
+  --bk-aside: 38%; /* split layout only */
+}
+/* The Live Demo's floating bar sits at the foot of the window: the first screen ends above it. */
+:root:has(.bdock) { --screen: calc(100svh - 4.75rem); }

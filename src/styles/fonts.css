@@ -1,0 +1,4 @@
+/* Two faces, Latin subset only. Rozha One uses `block`: the first word is sized for its own letters, so a
+   substitute face would be seen at the wrong width for a moment. Outfit swaps as usual. */
+@font-face { font-family: 'Rozha One'; font-display: block; font-weight: 400; src: url('@fontsource/rozha-one/files/rozha-one-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Outfit Variable'; font-display: swap; font-weight: 100 900; src: url('@fontsource-variable/outfit/files/outfit-latin-wght-normal.woff2') format('woff2'); }
