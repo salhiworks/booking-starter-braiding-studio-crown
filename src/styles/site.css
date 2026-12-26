@@ -553,3 +553,15 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 400; letter-spac
     background: linear-gradient(#bd3f1d 8rem, transparent 0);
   }
 }
+
+/* Long business names: src/lib/nameFit.ts marks them on <html>, and each takes the room this header really has. Short names stay as drawn. */
+[data-name] .site-header .wordmark { line-height: 1.02; }
+[data-name='medium'] .site-header .wordmark { font-size: clamp(2.03125rem, 9.07vw, 2.125rem); }
+[data-name='long'] .site-header .wordmark { font-size: clamp(1.09375rem, 5.07vw, 1.8125rem); }
+@media (min-width: 768px) {
+  [data-name] .site-header .wordmark { flex-shrink: 1000; min-width: min-content; white-space: normal; text-wrap: balance; }
+  [data-name='medium'] .site-header .wordmark { font-size: 1.75rem; }
+  [data-name='long'] .site-header .wordmark { font-size: clamp(1.25rem, 2.3vw, 1.75rem); }
+  [data-name] .site-nav a { white-space: nowrap; }
+  [data-name='medium'] .site-header .wordmark { font-size: clamp(1.375rem, 2.35vw, 1.75rem); }
+}
